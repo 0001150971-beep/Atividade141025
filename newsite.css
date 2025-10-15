@@ -1,0 +1,151 @@
+body{
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  flex-direction: column;
+
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #f8f9fb; 
+    color: #333; 
+
+
+header {
+    background-color: #3c7bd6;
+    padding: 15px 0;
+    text-align: left;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 80%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #3c7bd6;
+    text-align: left;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+ h1 {
+    text-align: center;
+    color: #2b2b2b;
+    font-family: "Poppins", sans-serif;
+    margin-top: 30px;
+}
+
+
+header {
+    background-color: #3c7bd6;
+    padding: 15px 0;
+    text-align: center;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 80%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2b2b2b;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 20px;
+}
+
+ul {
+    margin-left: 40px;
+    line-height: 1.6;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.8;
+}
+}
+
+li{
+    list-style: none;
+}
+
+
+.foto-centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+img[alt="minhafoto"] {
+     max-width: 200px;
+     width: 200px;
+     height: 200px;
+     border-radius: 50%;
+     object-fit: cover;
+     border: solid;
+     border-color: black;
+}
+
+
+.botao {
+    display: inline-block;
+    background-color: #3c7bd6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.botao:hover {
+    background-color: #265ca8;
+}
+
+.foto-centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+img[alt="infofoto"] {
+     max-width: 200px;
+     width: 200px;
+     height: 200px;
+     border-radius: 10%;
+     object-fit: cover;
+     border: solid;
+     border-color: black;
+}
